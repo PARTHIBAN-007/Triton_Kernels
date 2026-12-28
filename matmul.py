@@ -17,7 +17,7 @@ def naive_matmul_pseudo(A, B):
     for i in num_pids:
         m = i// M
         n = i % N
-        c[m,n] = dot(A[m,:], B[:,n])
+        C[m,n] = dot(A[m,:], B[:,n])
     return C
 
 def blocked_matmul_pseudo(A, B, BLOCK_SIZE_M, BLOCK_SIZE_N):
